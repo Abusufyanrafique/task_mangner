@@ -54,7 +54,7 @@ class HomeScreen extends StatelessWidget {
                 SizedBox(height: 6),
 
                 Text(
-                  "Organize your daily tasks 🚀",
+                  AppText.organizework,
                   style: TextStyle(color: Colors.white70),
                 )
               ],
@@ -70,7 +70,7 @@ class HomeScreen extends StatelessWidget {
               child: Obx(() => controller.tasks.isEmpty
                   ? const Center(
                       child: Text(
-                        "No Tasks Yet 🎯\nTap + to add task",
+                        AppText.notasks,
                         textAlign: TextAlign.center,
                         style: TextStyle(fontSize: 18),
                       ),

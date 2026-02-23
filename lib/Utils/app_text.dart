@@ -10,4 +10,5 @@ static const String addTask = "Add Task";
 static const String newTask = "New Task";
 static const String enterName = "Enter Name";
 static const String add = "Add";
+static const String organizework = "Organize your daily tasks 🚀";
 }

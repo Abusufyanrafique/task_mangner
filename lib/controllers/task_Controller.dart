@@ -39,7 +39,7 @@ class TaskController extends GetxController {
   // Add Task
   void addTask(String title) {
     if (title.trim().isEmpty) {
-      createdAt: DateTime.now();
+      // createdAt: DateTime.now();
       Get.snackbar("Error", "Task cannot be empty");
       return;
     }
